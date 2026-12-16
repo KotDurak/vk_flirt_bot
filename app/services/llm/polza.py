@@ -86,7 +86,6 @@ class LLMPolza(LLMBase):
             ],
             "reasoning": {
                 "enabled": False,  # Жестко выключаем режим рассуждений
-                "effort": "none",  # Уровень усилий: нулевой
                 "exclude": True  # На всякий пожарный: если модель всё же подумает, не включай это в ответ
             },
             "provider": {
